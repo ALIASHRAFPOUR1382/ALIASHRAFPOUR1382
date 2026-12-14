@@ -1,98 +1,101 @@
 <div align="center">
-  <img src="./banner.svg" width="100%" alt="Ali Ashrafpour | AI for Therapeutic Protein Design | University of Tabriz" />
+  <img src="./banner.svg" width="100%" alt="Ali Ashrafpour — AI for Therapeutic Protein Design" />
   <br/><br/>
-  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=aliashrafpour1382@gmail.com"><img width="24%" src="./assets/contact-gmail.svg" alt="Compose in Gmail" /></a>
-  <a href="mailto:aliashrafpour1382@gmail.com"><img width="24%" src="./assets/contact-email.svg" alt="Email Ali" /></a>
-  <a href="https://github.com/ALIASHRAFPOUR1382?tab=repositories"><img width="24%" src="./assets/contact-github.svg" alt="Explore GitHub" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=aliashrafpour1382@gmail.com"><img width="32%" src="./assets/contact-gmail.svg" alt="Compose in Gmail" /></a>
+  <a href="mailto:aliashrafpour1382@gmail.com"><img width="32%" src="./assets/contact-email.svg" alt="Email me for research collaboration" /></a>
+  <a href="https://github.com/ALIASHRAFPOUR1382?tab=repositories"><img width="32%" src="./assets/contact-github.svg" alt="Explore repositories" /></a>
   <br/><br/>
-  <strong>Artificial Intelligence for Molecular Discovery</strong>
+  <strong>Learning the language of proteins. Designing with evidence.</strong>
   <br/>
-  <sub>Machine Learning · Computational Biology · Research Engineering</sub>
+  <sub>Artificial Intelligence · Computational Biology · Scientific Research</sub>
 </div>
 
-## Research statement
+## Research identity
 
-I am a computer engineer and M.Sc. student in Artificial Intelligence at the **University of Tabriz**, with a primary research interest in **AI-driven therapeutic protein design**. I am interested in how learning algorithms can represent biological sequences and structures, reason about molecular properties, and help prioritize candidates for experimental investigation.
+I am a computer engineer and M.Sc. student in Artificial Intelligence at the **University of Tabriz**. My primary research direction is **AI for therapeutic protein design**, with a particular interest in how machine learning can connect amino acid sequences, three-dimensional structures, and biological function to guide molecular discovery.
 
-My long-term research ambition is to contribute to computational approaches that make therapeutic protein discovery more systematic, interpretable, and experimentally informed. I am particularly drawn to the intersection of protein representation learning, multi-objective design, uncertainty-aware prediction, and data-efficient experimental decision-making.
+I am interested in moving beyond predictive accuracy alone: toward models that make biologically meaningful predictions, account for uncertainty, and support testable decisions under limited experimental budgets. My long-term goal is to pursue doctoral research at the intersection of artificial intelligence, computational biology, and therapeutic protein engineering.
 
-Beyond molecular design, I investigate reliable language technologies, including cross-lingual retrieval-augmented generation and evidence-grounded evaluation. Across these domains, I view research software as an essential instrument for testing hypotheses, comparing methods fairly, and making results reproducible.
-
-## Research focus
+## Primary research agenda — AI for therapeutic protein design
 
 <div align="center">
-  <img width="49%" src="./assets/research-01.svg" alt="Primary direction: therapeutic protein design" />
-  <img width="49%" src="./assets/research-02.svg" alt="Machine learning for biology" />
-  <img width="49%" src="./assets/research-03.svg" alt="Reliable language models" />
-  <img width="49%" src="./assets/research-04.svg" alt="Reproducible AI" />
+  <img width="49%" src="./assets/research-01.svg" alt="Protein representation: sequence and structure" />
+  <img width="49%" src="./assets/research-02.svg" alt="Generative protein design" />
+  <img width="49%" src="./assets/research-03.svg" alt="Therapeutic candidate evaluation" />
+  <img width="49%" src="./assets/research-04.svg" alt="Experimental decision-making" />
 </div>
 
-### AI for therapeutic protein design
+My research interests are organized around four questions:
 
-My research interests center on questions such as:
+- **Sequence–structure–function:** How can protein language models, structural representations, and biological priors support meaningful inference about protein properties?
+- **Generative and inverse design:** How can conditional generative models propose sequences or structures that satisfy multiple therapeutic objectives?
+- **Candidate prioritization:** How can computational estimates of stability, binding, and developability be combined with uncertainty to prioritize candidates for further investigation?
+- **Data-efficient discovery:** How can active learning and decision-aware experimental selection improve the value of each experiment when labeled data and laboratory resources are limited?
 
-- **Protein representation:** How can sequence and structural information be encoded to preserve biologically meaningful relationships?
-- **Molecular design:** How can generative and predictive models support candidate selection under multiple design objectives?
-- **Experimental efficiency:** How can uncertainty and acquisition strategies inform which candidates should be evaluated next when experiments are expensive?
-- **Reliable evaluation:** How can computational predictions be assessed under realistic splits, appropriate baselines, and explicit limitations?
+These are research directions, not claims of validated therapeutic molecules or demonstrated clinical efficacy.
 
-These questions define my research agenda rather than claims of experimentally validated therapeutic candidates.
+### Research workflow
 
-### Complementary research: trustworthy language intelligence
+<img width="100%" src="./assets/framework.svg" alt="Represent, design, prioritize, validate: a conceptual research workflow" />
 
-I am also interested in the reliability of large language models, especially multilingual and low-resource settings. Key topics include cross-lingual information retrieval, retrieval–generation fidelity, citation correctness, selective answering, and the systematic measurement of unsupported claims.
+I value rigorous baselines, biologically meaningful evaluation, leakage-aware splitting, transparent uncertainty, and reproducible computational experiments. Computational screening provides hypotheses to investigate; experimental validation remains essential.
 
-## Research methodology
+### Methods and topics of interest
 
-<img width="100%" src="./assets/framework.svg" alt="Conceptual research workflow: define a biological objective, represent data, model and prioritize, evaluate and report" />
-
-| Research principle | Practical approach |
+| Molecular AI | Computational methodology |
 | :--- | :--- |
-| Scientific validity | Clear hypotheses, justified assumptions, meaningful baselines |
-| Generalization | Leakage-aware validation, appropriate data splits, error analysis |
-| Interpretability | Examine model behavior, uncertainty, and failure modes |
-| Reproducibility | Versioned code, traceable configurations, documented experiments |
-| Biological relevance | Distinguish computational predictions from experimental evidence |
+| Protein language models and embeddings | Representation learning and deep learning |
+| Structure-conditioned and inverse design | Generative modeling and optimization |
+| Sequence–structure–function relationships | Graph and geometric learning |
+| Multi-objective candidate prioritization | Uncertainty quantification and active learning |
+| In silico therapeutic candidate assessment | Robust evaluation and reproducible benchmarking |
 
-## Research engineering toolkit
+## Complementary research & engineering
 
-**Programming and scientific computation**
+My broader computer science interests include cryptography, reliable language intelligence, research software, and digital communications. These are complementary to, rather than replacements for, my primary molecular AI research direction.
 
-![Python](https://img.shields.io/badge/Python-142b40?style=for-the-badge&logo=python&logoColor=79dce7) ![Java](https://img.shields.io/badge/Java-142b40?style=for-the-badge) ![SQL](https://img.shields.io/badge/SQL-142b40?style=for-the-badge) ![Git](https://img.shields.io/badge/Git-142b40?style=for-the-badge&logo=git&logoColor=ffffff) ![LaTeX](https://img.shields.io/badge/LaTeX-142b40?style=for-the-badge&logo=latex&logoColor=ffffff)
+<div align="center">
+  <img width="49%" src="./assets/domain-01.svg" alt="Cryptography and information security" />
+  <img width="49%" src="./assets/domain-02.svg" alt="Trustworthy NLP and RAG" />
+  <img width="49%" src="./assets/domain-03.svg" alt="Research software engineering" />
+  <img width="49%" src="./assets/domain-04.svg" alt="Signals and communications" />
+</div>
 
-**Scientific domains and methods of interest**
-
-`Machine Learning` · `Deep Learning` · `Protein Informatics` · `Computational Biology` · `Representation Learning` · `Generative Modeling` · `Uncertainty Estimation` · `Cross-Lingual RAG` · `Model Evaluation`
+- **Cryptography:** Attribute-based encryption, secure access control, and performance analysis, particularly in healthcare contexts.
+- **Language intelligence:** Cross-lingual retrieval-augmented generation, evidence-grounded answering, citation fidelity, and evaluation in low-resource languages.
+- **Research engineering:** Reliable scientific code, reproducible experiments, software architecture, and computational benchmarking.
 
 ## Selected public software projects
 
-A selection of public engineering repositories from my broader computer science background. These are separate from my ongoing research agenda.
-
 <div align="center">
-  <a href="https://github.com/ALIASHRAFPOUR1382/attribute-based-encryption-healthcare-performance-analysis"><img width="48%" src="./assets/project-01.svg" alt="Attribute-based encryption performance analysis" /></a>
-  <a href="https://github.com/ALIASHRAFPOUR1382/unit-converter-microservice"><img width="48%" src="./assets/project-02.svg" alt="Unit converter microservice" /></a>
-  <a href="https://github.com/ALIASHRAFPOUR1382/python-js-authentication-system"><img width="48%" src="./assets/project-03.svg" alt="Authentication system" /></a>
-  <a href="https://github.com/ALIASHRAFPOUR1382/line-coding-simulator"><img width="48%" src="./assets/project-04.svg" alt="Line coding simulator" /></a>
-  <a href="https://github.com/ALIASHRAFPOUR1382/thermal-noise-telecommunication-signals"><img width="48%" src="./assets/project-05.svg" alt="Thermal noise simulation" /></a>
+  <a href="https://github.com/ALIASHRAFPOUR1382/attribute-based-encryption-healthcare-performance-analysis"><img width="49%" src="./assets/project-01.svg" alt="Attribute-based encryption performance analysis" /></a>
+  <a href="https://github.com/ALIASHRAFPOUR1382/unit-converter-microservice"><img width="49%" src="./assets/project-02.svg" alt="Unit converter microservice" /></a>
+  <a href="https://github.com/ALIASHRAFPOUR1382/python-js-authentication-system"><img width="49%" src="./assets/project-03.svg" alt="Authentication system" /></a>
+  <a href="https://github.com/ALIASHRAFPOUR1382/line-coding-simulator"><img width="49%" src="./assets/project-04.svg" alt="Line coding simulator" /></a>
+  <a href="https://github.com/ALIASHRAFPOUR1382/thermal-noise-telecommunication-signals"><img width="49%" src="./assets/project-05.svg" alt="Thermal noise simulation" /></a>
 </div>
 
 [Explore all public repositories](https://github.com/ALIASHRAFPOUR1382?tab=repositories)
+
+## Research engineering toolkit
+
+`Python` · `Java` · `SQL` · `Git` · `LaTeX` · `Scientific Computing` · `Experimental Evaluation`
 
 ## Open-source activity
 
 <a href="https://github.com/ALIASHRAFPOUR1382#contributions"><img width="100%" src="./assets/activity.svg" alt="Public GitHub activity dashboard" /></a>
 
-[View GitHub contribution history](https://github.com/ALIASHRAFPOUR1382#contributions) · [Browse repositories](https://github.com/ALIASHRAFPOUR1382?tab=repositories)
+[View contribution history](https://github.com/ALIASHRAFPOUR1382#contributions)
 
 ## Academic collaboration
 
-I welcome conversations with researchers and engineers working on AI for biological discovery, therapeutic protein engineering, reliable machine learning, and reproducible scientific software. I am particularly interested in interdisciplinary research collaborations and future doctoral research opportunities in AI and computational biology.
+I welcome discussions with researchers working in protein engineering, computational drug discovery, molecular machine learning, and reliable AI. I am particularly interested in interdisciplinary scientific collaboration and future doctoral research opportunities.
 
 <div align="center">
-  <a href="mailto:aliashrafpour1382@gmail.com"><img width="27%" src="./assets/contact-email.svg" alt="Direct email" /></a>
-  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=aliashrafpour1382@gmail.com"><img width="27%" src="./assets/contact-gmail.svg" alt="Compose in Gmail" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=aliashrafpour1382@gmail.com"><img width="32%" src="./assets/contact-gmail.svg" alt="Compose in Gmail" /></a>
+  <a href="mailto:aliashrafpour1382@gmail.com"><img width="32%" src="./assets/contact-email.svg" alt="Send email" /></a>
   <br/>
   <a href="mailto:aliashrafpour1382@gmail.com">aliashrafpour1382@gmail.com</a>
   <br/><br/>
-  <sub>University of Tabriz · Artificial Intelligence · Research &amp; Engineering</sub>
+  <sub>University of Tabriz · AI for Molecular Discovery</sub>
 </div>
