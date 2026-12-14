@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.svg" width="100%" alt="Ali Ashrafpour — M.Sc. AI student, University of Tabriz. AI for therapeutic protein design; rotating C-alpha ribbon derived from PDB 1CRN." />
+  <img src="./banner.svg" width="100%" alt="Ali Ashrafpour — M.Sc. AI student, University of Tabriz. AI for therapeutic protein design; rotating shaded C-alpha ribbon derived from PDB 1CRN." />
   <br/><br/>
   <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=aliashrafpour1382@gmail.com"><img width="24%" src="./assets/contact-gmail.svg" alt="Compose in Gmail" /></a>
   <a href="mailto:aliashrafpour1382@gmail.com"><img width="24%" src="./assets/contact-email.svg" alt="Send email" /></a>
@@ -39,9 +39,9 @@ These are research interests and methodological directions, not claims of experi
 
 ### Molecular structure explorer
 
-The animated banner uses the 46 deposited Cα coordinates of [crambin (PDB 1CRN)](https://www.rcsb.org/structure/1CRN), with secondary-structure annotations from the PDB file. The ribbon is a simplified, programmatically generated representation, and rotation is a rigid view transformation, not a folding simulation. Crambin is a structural reference, not a therapeutic candidate or my own discovery.
+The animated banner uses the 46 deposited Cα coordinates of [crambin (PDB 1CRN)](https://www.rcsb.org/structure/1CRN), with secondary-structure annotations from the PDB file. The shaded, rounded ribbon mesh is a simplified, programmatically generated representation, and rotation is a rigid view transformation, not a folding simulation. Crambin is a structural reference, not a therapeutic candidate or my own discovery.
 
-The companion [interactive molecular portfolio](https://aliashrafpour1382.github.io/ALIASHRAFPOUR1382/) includes a local rotating ribbon viewer and optional full-coordinate views of [Trp-cage (1L2Y)](https://www.rcsb.org/structure/1L2Y) and [human antibody b12 (1HZH)](https://www.rcsb.org/structure/1HZH). GitHub Pages must be enabled first. Alternatively, explore the linked structures directly at RCSB PDB.
+The companion [interactive molecular portfolio](https://aliashrafpour1382.github.io/ALIASHRAFPOUR1382/) includes a local rotating ribbon viewer with zoom and optional full-coordinate views of [Crambin (1CRN)](https://www.rcsb.org/structure/1CRN), [Trp-cage (1L2Y)](https://www.rcsb.org/structure/1L2Y) and [human antibody b12 (1HZH)](https://www.rcsb.org/structure/1HZH). GitHub Pages must be enabled first. Alternatively, explore the linked structures directly at RCSB PDB.
 
 ## Complementary research & engineering
 
