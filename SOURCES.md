@@ -5,10 +5,14 @@
 - Human antibody b12, PDB [1HZH](https://www.rcsb.org/structure/1HZH). Optional live viewer fetches deposited coordinates at runtime.
 - Live full-coordinate views use [3Dmol.js](https://3dmol.org/). Internet access and WebGL are required for the optional full-coordinate models. The default 1CRN viewer works without external libraries or network requests. The visualizations show rigid viewing rotations, not simulations or newly designed structures.
 - Regenerate SVG graphics and local 3D geometry: `python -m pip install numpy fonttools` then `python scripts/build_design.py`.
-- GitHub README uses SVG with SMIL animation. Rendering and motion depend on GitHub/browser behavior; first frame is available without animation. No generated raster or GIF assets are included.
-- GitHub Pages: Settings → Pages → Deploy from a branch → main → /docs → Save. Local preview: open `docs/index.html` in a modern browser. The README's molecular lab button becomes functional after Pages deployment.
+- GitHub README uses SVG with SMIL animation. Rendering and motion depend on GitHub/browser behavior; first frame is available without animation. V7 used no generated raster or GIF assets. V8 includes four conceptual raster illustrations; no GIF.
+- GitHub Pages: Settings → Pages → Deploy from a branch → main → /docs → Save. Local preview: open `docs/index.html` for the story or `docs/lab.html` for the viewer in a modern browser. The README's molecular lab button becomes functional after Pages deployment.
 - The Gmail link makes the requested address publicly visible. Remove it from README and docs if that is not desired.
 
 ## V7 design notes
 
 The V7 ribbon uses an eight-sided rounded cross-section, depth-sorted faces, diffuse and specular shading, and 60 precomputed rigid-rotation views. Geometry remains derived from the same deposited Cα coordinates. The website renders the same mesh with Canvas; full atomic coordinates can be requested separately. The banner and buttons use vector outlines of selected text in Inter and Noto Serif; no font files are distributed. To regenerate with matching locally installed fonts, set `INTER_FONT_DIR` and `SERIF_FONT` to the corresponding local paths. A fallback to SVG text is provided if those fonts are unavailable. Website body typography uses locally available font families. The banner has a static first-frame fallback; live motion depends on GitHub and browser support.
+
+## V8 visual narrative
+
+Four conceptual molecular illustrations are cropped from the user-approved artwork and shown in a script-free SVG slideshow and an HTML/CSS/JavaScript player. The SVG has a static final-frame fallback; GitHub does not officially guarantee SVG animation. The HTML player uses a five-second dwell per stage and respects reduced-motion preferences. Artwork labels, chemical geometry and sequence are not validated; the narrative is not a real folding simulation. The real PDB viewer is preserved separately at `docs/lab.html`. The earlier `scripts/build_design.py` generates the V7 structural banner and should not be rerun over the V8 banner unless intentionally restoring it. LinkedIn, Google Scholar and CV links were omitted because verified destinations were not provided. The Gmail address is publicly visible.

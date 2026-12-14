@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.svg" width="100%" alt="Ali Ashrafpour — M.Sc. AI student, University of Tabriz. AI for therapeutic protein design; rotating shaded C-alpha ribbon derived from PDB 1CRN." />
+  <img src="./banner.svg" width="100%" alt="Ali Ashrafpour — M.Sc. AI student, University of Tabriz. AI for therapeutic protein design; four conceptual illustrations of sequence to structure." />
   <br/><br/>
   <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=aliashrafpour1382@gmail.com"><img width="24%" src="./assets/contact-gmail.svg" alt="Compose in Gmail" /></a>
   <a href="mailto:aliashrafpour1382@gmail.com"><img width="24%" src="./assets/contact-email.svg" alt="Send email" /></a>
@@ -9,6 +9,10 @@
   <b>From biological sequences to computational hypotheses.</b><br/>
   <sub>Artificial Intelligence · Computational Biology · Research Engineering</sub>
 </div>
+
+<div align="center"><sub>Four conceptual stages · 5 seconds each · 20-second loop where SVG animation is supported. Illustrations are not validated molecular structures or a simulated folding pathway.</sub></div>
+
+[Play the four-stage interactive visual narrative](https://aliashrafpour1382.github.io/ALIASHRAFPOUR1382/) · [View real PDB structures](https://aliashrafpour1382.github.io/ALIASHRAFPOUR1382/lab.html)
 
 ## Research identity
 
@@ -39,9 +43,9 @@ These are research interests and methodological directions, not claims of experi
 
 ### Molecular structure explorer
 
-The animated banner uses the 46 deposited Cα coordinates of [crambin (PDB 1CRN)](https://www.rcsb.org/structure/1CRN), with secondary-structure annotations from the PDB file. The shaded, rounded ribbon mesh is a simplified, programmatically generated representation, and rotation is a rigid view transformation, not a folding simulation. Crambin is a structural reference, not a therapeutic candidate or my own discovery.
+The banner is a **conceptual illustration** of sequence, peptide-chain formation, secondary structure and a folded protein. Artwork labels and geometry are not validated (including some residue abbreviations); it must not be used as scientific evidence. The stages are pedagogical, not a molecular-dynamics trajectory.
 
-The companion [interactive molecular portfolio](https://aliashrafpour1382.github.io/ALIASHRAFPOUR1382/) includes a local rotating ribbon viewer with zoom and optional full-coordinate views of [Crambin (1CRN)](https://www.rcsb.org/structure/1CRN), [Trp-cage (1L2Y)](https://www.rcsb.org/structure/1L2Y) and [human antibody b12 (1HZH)](https://www.rcsb.org/structure/1HZH). GitHub Pages must be enabled first. Alternatively, explore the linked structures directly at RCSB PDB.
+For actual structural data, the [molecular lab](https://aliashrafpour1382.github.io/ALIASHRAFPOUR1382/lab.html) retains the 46 deposited Cα coordinates of [crambin (PDB 1CRN)](https://www.rcsb.org/structure/1CRN), with optional full-coordinate views of [Trp-cage (1L2Y)](https://www.rcsb.org/structure/1L2Y) and [human antibody b12 (1HZH)](https://www.rcsb.org/structure/1HZH). Pages must be enabled first. These are reference structures, not therapeutic candidates I have designed.
 
 ## Complementary research & engineering
 
@@ -51,6 +55,16 @@ The companion [interactive molecular portfolio](https://aliashrafpour1382.github
 - **Communications:** signal representation, line coding and simulation.
 
 [Browse my public repositories](https://github.com/ALIASHRAFPOUR1382?tab=repositories) · [Search encryption projects](https://github.com/ALIASHRAFPOUR1382?tab=repositories&q=encryption) · [Search authentication projects](https://github.com/ALIASHRAFPOUR1382?tab=repositories&q=authentication)
+
+## Selected public projects
+
+| Project | Engineering focus |
+| --- | --- |
+| [Cryptographic performance analysis](https://github.com/ALIASHRAFPOUR1382/attribute-based-encryption-healthcare-performance-analysis) | Comparative cryptographic benchmarking for healthcare systems |
+| [Authentication system](https://github.com/ALIASHRAFPOUR1382/python-js-authentication-system) | Python, JavaScript, OTP and session management |
+| [Unit converter microservice](https://github.com/ALIASHRAFPOUR1382/unit-converter-microservice) | FastAPI, SQLAlchemy, Pydantic, Docker |
+| [Line coding simulator](https://github.com/ALIASHRAFPOUR1382/line-coding-simulator) | Digital communication and signal visualization |
+| [Thermal noise simulation](https://github.com/ALIASHRAFPOUR1382/thermal-noise-telecommunication-signals) | Signal generation, noise calculation and visualization |
 
 ## Research principles
 
