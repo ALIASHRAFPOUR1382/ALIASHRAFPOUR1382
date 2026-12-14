@@ -31,17 +31,17 @@ def render(account, events, today):
         day = datetime.fromisoformat(event['created_at'].replace('Z', '+00:00')).date()
         if day in days:
             counts[day] += 1
-    def text(x,y,s,size=16,color='#c1d0e8',weight=400):
+    def text(x,y,s,size=16,color='#496577',weight=400):
         return f'<text x="{x}" y="{y}" font-family="Arial,sans-serif" font-size="{size}" font-weight="{weight}" fill="{color}">{escape(str(s))}</text>'
-    items = ['<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Public GitHub account activity"><rect x="1" y="1" width="1198" height="318" rx="16" fill="#101e30" stroke="#344963"/>', text(32,42,'PUBLIC GITHUB ACTIVITY',17,'#70e7d5',700)]
+    items = ['<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Public GitHub account activity"><rect x="1" y="1" width="1198" height="318" rx="16" fill="#ffffff" stroke="#d5e2e9"/>', text(32,42,'PUBLIC GITHUB ACTIVITY',17,'#0b807f',700)]
     for i,(label,value) in enumerate([('PUBLIC REPOSITORIES',account['public_repos']),('FOLLOWERS',account['followers']),('RECENT PUBLIC EVENTS',sum(counts.values()))]):
         x=32+i*390
-        items += [text(x,83,label,13),text(x,119,value,32,'#f2f7ff',700)]
+        items += [text(x,83,label,13),text(x,119,value,32,'#183247',700)]
     peak=max([1,*counts.values()])
     for i,day in enumerate(days):
         h=80*counts[day]/peak
         x=32+i*38
-        items.append(f'<rect x="{x}" y="{224-max(2,h):.2f}" width="25" height="{max(2,h):.2f}" rx="3" fill="{"#65e7d1" if h else "#344963"}"/>')
+        items.append(f'<rect x="{x}" y="{224-max(2,h):.2f}" width="25" height="{max(2,h):.2f}" rx="3" fill="{"#0d9488" if h else "#d5e2e9"}"/>')
     items += [text(32,249,days[0].isoformat(),12),text(1062,249,days[-1].isoformat(),12),text(32,281,'Public events returned by GitHub API · last 30 UTC days · profile repository excluded',15),text(32,302,'Not total commits or contributions; API results may be incomplete or delayed.',13),'</svg>']
     return ''.join(items)
 

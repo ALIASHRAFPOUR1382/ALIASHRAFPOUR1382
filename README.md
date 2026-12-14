@@ -1,101 +1,69 @@
 <div align="center">
-  <img src="./banner.svg" width="100%" alt="Ali Ashrafpour — AI for Therapeutic Protein Design" />
+  <img src="./banner.svg" width="100%" alt="Ali Ashrafpour — M.Sc. AI student, University of Tabriz. AI for therapeutic protein design; rotating C-alpha ribbon derived from PDB 1CRN." />
   <br/><br/>
-  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=aliashrafpour1382@gmail.com"><img width="32%" src="./assets/contact-gmail.svg" alt="Compose in Gmail" /></a>
-  <a href="mailto:aliashrafpour1382@gmail.com"><img width="32%" src="./assets/contact-email.svg" alt="Email me for research collaboration" /></a>
-  <a href="https://github.com/ALIASHRAFPOUR1382?tab=repositories"><img width="32%" src="./assets/contact-github.svg" alt="Explore repositories" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=aliashrafpour1382@gmail.com"><img width="24%" src="./assets/contact-gmail.svg" alt="Compose in Gmail" /></a>
+  <a href="mailto:aliashrafpour1382@gmail.com"><img width="24%" src="./assets/contact-email.svg" alt="Send email" /></a>
+  <a href="https://github.com/ALIASHRAFPOUR1382?tab=repositories"><img width="24%" src="./assets/contact-github.svg" alt="Public repositories" /></a>
+  <a href="https://aliashrafpour1382.github.io/ALIASHRAFPOUR1382/"><img width="24%" src="./assets/contact-lab.svg" alt="Molecular research portfolio (GitHub Pages)" /></a>
   <br/><br/>
-  <strong>Learning the language of proteins. Designing with evidence.</strong>
-  <br/>
-  <sub>Artificial Intelligence · Computational Biology · Scientific Research</sub>
+  <b>From biological sequences to computational hypotheses.</b><br/>
+  <sub>Artificial Intelligence · Computational Biology · Research Engineering</sub>
 </div>
 
 ## Research identity
 
-I am a computer engineer and M.Sc. student in Artificial Intelligence at the **University of Tabriz**. My primary research direction is **AI for therapeutic protein design**, with a particular interest in how machine learning can connect amino acid sequences, three-dimensional structures, and biological function to guide molecular discovery.
+I am a computer engineer and M.Sc. student in Artificial Intelligence at the **University of Tabriz**. My primary research direction is **AI for therapeutic protein design**: learning biologically meaningful representations, connecting sequence and structure with function, and developing computational methods that support informed molecular design decisions.
 
-I am interested in moving beyond predictive accuracy alone: toward models that make biologically meaningful predictions, account for uncertainty, and support testable decisions under limited experimental budgets. My long-term goal is to pursue doctoral research at the intersection of artificial intelligence, computational biology, and therapeutic protein engineering.
+I am especially interested in the intersection of protein language models, generative design, uncertainty-aware prediction, and data-efficient experimental prioritization. My broader goal is to build research software that makes computational hypotheses testable, evaluation transparent, and results reproducible. I welcome interdisciplinary collaboration and future doctoral research opportunities in AI and computational biology.
 
-## Primary research agenda — AI for therapeutic protein design
+## Research directions
 
 <div align="center">
-  <img width="49%" src="./assets/research-01.svg" alt="Protein representation: sequence and structure" />
-  <img width="49%" src="./assets/research-02.svg" alt="Generative protein design" />
-  <img width="49%" src="./assets/research-03.svg" alt="Therapeutic candidate evaluation" />
-  <img width="49%" src="./assets/research-04.svg" alt="Experimental decision-making" />
+  <img width="49%" src="./assets/research-01.svg" alt="Therapeutic protein design" />
+  <img width="49%" src="./assets/research-02.svg" alt="Molecular machine learning" />
+  <img width="49%" src="./assets/research-03.svg" alt="Reliable language intelligence" />
+  <img width="49%" src="./assets/research-04.svg" alt="Cryptography and security" />
 </div>
 
-My research interests are organized around four questions:
+### AI for therapeutic protein design
 
-- **Sequence–structure–function:** How can protein language models, structural representations, and biological priors support meaningful inference about protein properties?
-- **Generative and inverse design:** How can conditional generative models propose sequences or structures that satisfy multiple therapeutic objectives?
-- **Candidate prioritization:** How can computational estimates of stability, binding, and developability be combined with uncertainty to prioritize candidates for further investigation?
-- **Data-efficient discovery:** How can active learning and decision-aware experimental selection improve the value of each experiment when labeled data and laboratory resources are limited?
+| Research question | Directions of interest |
+| --- | --- |
+| Representation | Protein language models, sequence and structural embeddings |
+| Design | Generative modeling, inverse folding, multi-objective optimization |
+| Candidate assessment | Stability, binding, developability and uncertainty-aware prediction |
+| Experimental decisions | Active learning and budget-aware candidate prioritization |
+| Scientific evaluation | Leakage-aware splits, baselines, calibration, reproducibility |
 
-These are research directions, not claims of validated therapeutic molecules or demonstrated clinical efficacy.
+These are research interests and methodological directions, not claims of experimentally validated therapeutic candidates.
 
-### Research workflow
+### Molecular structure explorer
 
-<img width="100%" src="./assets/framework.svg" alt="Represent, design, prioritize, validate: a conceptual research workflow" />
+The animated banner uses the 46 deposited Cα coordinates of [crambin (PDB 1CRN)](https://www.rcsb.org/structure/1CRN), with secondary-structure annotations from the PDB file. The ribbon is a simplified, programmatically generated representation, and rotation is a rigid view transformation, not a folding simulation. Crambin is a structural reference, not a therapeutic candidate or my own discovery.
 
-I value rigorous baselines, biologically meaningful evaluation, leakage-aware splitting, transparent uncertainty, and reproducible computational experiments. Computational screening provides hypotheses to investigate; experimental validation remains essential.
-
-### Methods and topics of interest
-
-| Molecular AI | Computational methodology |
-| :--- | :--- |
-| Protein language models and embeddings | Representation learning and deep learning |
-| Structure-conditioned and inverse design | Generative modeling and optimization |
-| Sequence–structure–function relationships | Graph and geometric learning |
-| Multi-objective candidate prioritization | Uncertainty quantification and active learning |
-| In silico therapeutic candidate assessment | Robust evaluation and reproducible benchmarking |
+The companion [interactive molecular portfolio](https://aliashrafpour1382.github.io/ALIASHRAFPOUR1382/) includes a local rotating ribbon viewer and optional full-coordinate views of [Trp-cage (1L2Y)](https://www.rcsb.org/structure/1L2Y) and [human antibody b12 (1HZH)](https://www.rcsb.org/structure/1HZH). GitHub Pages must be enabled first. Alternatively, explore the linked structures directly at RCSB PDB.
 
 ## Complementary research & engineering
 
-My broader computer science interests include cryptography, reliable language intelligence, research software, and digital communications. These are complementary to, rather than replacements for, my primary molecular AI research direction.
+- **NLP and trustworthy LLMs:** cross-lingual retrieval-augmented generation, retrieval–generation fidelity, citation correctness and selective answering.
+- **Cryptography and information security:** attribute-based encryption, performance analysis, authentication and secure software.
+- **Software engineering:** backend services, APIs, scientific computing, reproducible experiments.
+- **Communications:** signal representation, line coding and simulation.
 
-<div align="center">
-  <img width="49%" src="./assets/domain-01.svg" alt="Cryptography and information security" />
-  <img width="49%" src="./assets/domain-02.svg" alt="Trustworthy NLP and RAG" />
-  <img width="49%" src="./assets/domain-03.svg" alt="Research software engineering" />
-  <img width="49%" src="./assets/domain-04.svg" alt="Signals and communications" />
-</div>
+[Browse my public repositories](https://github.com/ALIASHRAFPOUR1382?tab=repositories) · [Search encryption projects](https://github.com/ALIASHRAFPOUR1382?tab=repositories&q=encryption) · [Search authentication projects](https://github.com/ALIASHRAFPOUR1382?tab=repositories&q=authentication)
 
-- **Cryptography:** Attribute-based encryption, secure access control, and performance analysis, particularly in healthcare contexts.
-- **Language intelligence:** Cross-lingual retrieval-augmented generation, evidence-grounded answering, citation fidelity, and evaluation in low-resource languages.
-- **Research engineering:** Reliable scientific code, reproducible experiments, software architecture, and computational benchmarking.
+## Research principles
 
-## Selected public software projects
+`Scientific validity` · `Reproducibility` · `Uncertainty awareness` · `Biological relevance` · `Transparent limitations`
 
-<div align="center">
-  <a href="https://github.com/ALIASHRAFPOUR1382/attribute-based-encryption-healthcare-performance-analysis"><img width="49%" src="./assets/project-01.svg" alt="Attribute-based encryption performance analysis" /></a>
-  <a href="https://github.com/ALIASHRAFPOUR1382/unit-converter-microservice"><img width="49%" src="./assets/project-02.svg" alt="Unit converter microservice" /></a>
-  <a href="https://github.com/ALIASHRAFPOUR1382/python-js-authentication-system"><img width="49%" src="./assets/project-03.svg" alt="Authentication system" /></a>
-  <a href="https://github.com/ALIASHRAFPOUR1382/line-coding-simulator"><img width="49%" src="./assets/project-04.svg" alt="Line coding simulator" /></a>
-  <a href="https://github.com/ALIASHRAFPOUR1382/thermal-noise-telecommunication-signals"><img width="49%" src="./assets/project-05.svg" alt="Thermal noise simulation" /></a>
-</div>
+## Public GitHub activity
 
-[Explore all public repositories](https://github.com/ALIASHRAFPOUR1382?tab=repositories)
+<a href="https://github.com/ALIASHRAFPOUR1382#contributions"><img width="100%" src="./assets/activity.svg" alt="Public activity dashboard" /></a>
 
-## Research engineering toolkit
-
-`Python` · `Java` · `SQL` · `Git` · `LaTeX` · `Scientific Computing` · `Experimental Evaluation`
-
-## Open-source activity
-
-<a href="https://github.com/ALIASHRAFPOUR1382#contributions"><img width="100%" src="./assets/activity.svg" alt="Public GitHub activity dashboard" /></a>
-
-[View contribution history](https://github.com/ALIASHRAFPOUR1382#contributions)
+[Contribution history](https://github.com/ALIASHRAFPOUR1382#contributions)
 
 ## Academic collaboration
 
-I welcome discussions with researchers working in protein engineering, computational drug discovery, molecular machine learning, and reliable AI. I am particularly interested in interdisciplinary scientific collaboration and future doctoral research opportunities.
+I welcome conversations about protein design, molecular machine learning, reliable AI and research engineering. Contact me at [aliashrafpour1382@gmail.com](mailto:aliashrafpour1382@gmail.com).
 
-<div align="center">
-  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=aliashrafpour1382@gmail.com"><img width="32%" src="./assets/contact-gmail.svg" alt="Compose in Gmail" /></a>
-  <a href="mailto:aliashrafpour1382@gmail.com"><img width="32%" src="./assets/contact-email.svg" alt="Send email" /></a>
-  <br/>
-  <a href="mailto:aliashrafpour1382@gmail.com">aliashrafpour1382@gmail.com</a>
-  <br/><br/>
-  <sub>University of Tabriz · AI for Molecular Discovery</sub>
-</div>
+<sub>Structure attribution: RCSB PDB 1CRN, 1L2Y and 1HZH; original depositors and linked publications. See [implementation and sources](./SOURCES.md).</sub>
