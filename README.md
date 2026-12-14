@@ -1,57 +1,79 @@
 <div align="center">
-  <img src="./banner.svg" width="100%" alt="Ali Ashrafpour — AI Research & Software Engineering" />
-  <br />
-  <strong>M.Sc. Student in Artificial Intelligence · University of Tabriz</strong>
-  <br />
-  <sub>Applied AI · Research Software · Enterprise Systems</sub>
-  <br /><br />
-  <a href="https://github.com/ALIASHRAFPOUR1382?tab=repositories"><img src="https://img.shields.io/badge/Explore_my_projects-16394D?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore my projects" /></a>
-  <a href="https://github.com/ALIASHRAFPOUR1382?tab=followers"><img src="https://img.shields.io/github/followers/ALIASHRAFPOUR1382?style=for-the-badge&amp;color=1E806F&amp;label=Follow&amp;logo=github" alt="GitHub followers" /></a>
+  <img src="./banner.svg" width="100%" alt="Ali Ashrafpour — AI Research &amp; Software Engineering" />
+  <br/><br/>
+  <a href="https://github.com/ALIASHRAFPOUR1382?tab=repositories"><img alt="Public repositories" src="https://img.shields.io/badge/EXPLORE_PROJECTS-1e3554?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
+  <a href="https://github.com/ALIASHRAFPOUR1382?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ALIASHRAFPOUR1382?style=for-the-badge&amp;logo=github&amp;label=FOLLOWERS&amp;color=176e68" /></a>
+  <a href="https://github.com/ALIASHRAFPOUR1382#contributions"><img alt="Contribution activity" src="https://img.shields.io/badge/CONTRIBUTIONS-5d479e?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
 </div>
 
-## About me
+## 01 / About
 
-I'm a computer engineer and graduate student in Artificial Intelligence at the University of Tabriz. My interests lie at the intersection of machine learning, scientific research, and practical software engineering. I also work with Odoo ERP, from implementation and deployment to custom module development and business process automation.
+I am a computer engineer and M.Sc. student in Artificial Intelligence at the University of Tabriz. My work connects **machine learning, scientific research, and software engineering**, with a particular interest in AI for therapeutic protein design and reliable intelligent systems.
 
-I enjoy turning research questions into reproducible experiments, and complex workflows into reliable software. My current interests include AI for therapeutic protein design, natural language processing, and the evaluation of intelligent systems.
+Alongside research, I specialize in **Odoo development and ERP implementation**, bridging technical architecture, custom module development, and real business processes.
 
-## Research & engineering focus
+## 02 / Research & engineering directions
 
-| Artificial Intelligence | Software Engineering |
+| AI & scientific research | Enterprise & software engineering |
 | :--- | :--- |
-| Machine learning & deep learning | Python backend development & REST APIs |
-| NLP, LLMs & retrieval-augmented generation | Odoo development & ERP implementation |
-| AI for therapeutic protein design | Business workflow automation |
-| Reproducible experiments & model evaluation | Relational databases & containerized services |
+| AI for therapeutic protein design | Odoo customization and deployment |
+| Deep learning and model evaluation | ERP integration and workflow automation |
+| NLP, LLMs and retrieval-augmented generation | Backend services and REST APIs |
+| Reproducible experiments and scientific computing | Database design and maintainable software |
 
-## Selected public projects
+**Research philosophy:** rigorous evaluation, reproducible experiments, and clear documentation.
 
-| Project | Description |
-| :--- | :--- |
-| [Cryptographic Performance Analysis](https://github.com/ALIASHRAFPOUR1382/attribute-based-encryption-healthcare-performance-analysis) | Comparative benchmarking of encryption approaches in healthcare smart grid systems. |
-| [Unit Converter Microservice](https://github.com/ALIASHRAFPOUR1382/unit-converter-microservice) | FastAPI service with REST endpoints, database operations, filtering, pagination, Excel export, and Docker support. |
-| [Authentication System](https://github.com/ALIASHRAFPOUR1382/python-js-authentication-system) | Python and JavaScript authentication system featuring OTP verification and session management. |
-| [Line Coding Simulator](https://github.com/ALIASHRAFPOUR1382/line-coding-simulator) | Educational simulation and visualization of digital line coding methods. |
-| [Thermal Noise Simulation](https://github.com/ALIASHRAFPOUR1382/thermal-noise-telecommunication-signals) | Scientific simulation exploring thermal noise in telecommunication signals. |
-
-## Technologies
-
-**Languages & data**
-
-![Python](https://img.shields.io/badge/Python-172D40?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-172D40?style=flat-square&logo=javascript) ![SQL](https://img.shields.io/badge/SQL-172D40?style=flat-square)
-
-**Research & machine learning**
-
-![Machine learning](https://img.shields.io/badge/Machine_Learning-176D62?style=flat-square) ![NLP](https://img.shields.io/badge/NLP-176D62?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-176D62?style=flat-square) ![Scientific computing](https://img.shields.io/badge/Scientific_Computing-176D62?style=flat-square)
-
-**Backend & enterprise**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-172D40?style=flat-square&logo=fastapi) ![Odoo](https://img.shields.io/badge/Odoo-172D40?style=flat-square&logo=odoo) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-172D40?style=flat-square&logo=sqlalchemy) ![Docker](https://img.shields.io/badge/Docker-172D40?style=flat-square&logo=docker) ![Git](https://img.shields.io/badge/Git-172D40?style=flat-square&logo=git)
-
-## GitHub activity
-
-[View repositories](https://github.com/ALIASHRAFPOUR1382?tab=repositories) · [View contribution activity](https://github.com/ALIASHRAFPOUR1382#contributions)
+## 03 / Selected public projects
 
 <div align="center">
-  <sub>Open to research collaboration, open-source contributions, and applied AI projects.</sub>
+  <a href="https://github.com/ALIASHRAFPOUR1382/attribute-based-encryption-healthcare-performance-analysis"><img width="48%" src="./assets/project-01.svg" alt="Cryptographic benchmarking" /></a>
+  <a href="https://github.com/ALIASHRAFPOUR1382/unit-converter-microservice"><img width="48%" src="./assets/project-02.svg" alt="Unit converter microservice" /></a>
+</div>
+
+<div align="center">
+  <a href="https://github.com/ALIASHRAFPOUR1382/python-js-authentication-system"><img width="48%" src="./assets/project-03.svg" alt="Authentication system" /></a>
+  <a href="https://github.com/ALIASHRAFPOUR1382/line-coding-simulator"><img width="48%" src="./assets/project-04.svg" alt="Line coding simulator" /></a>
+</div>
+
+<div align="center">
+  <a href="https://github.com/ALIASHRAFPOUR1382/thermal-noise-telecommunication-signals"><img width="48%" src="./assets/project-05.svg" alt="Thermal noise simulation" /></a>
+</div>
+
+[Browse all repositories](https://github.com/ALIASHRAFPOUR1382?tab=repositories)
+
+## 04 / Technology stack
+
+<div align="center">
+
+**Languages and data**
+
+![Python](https://img.shields.io/badge/Python-182842?style=for-the-badge&logo=python&logoColor=7ddde8) ![JavaScript](https://img.shields.io/badge/JavaScript-182842?style=for-the-badge&logo=javascript&logoColor=f7df1e) ![SQL](https://img.shields.io/badge/SQL-182842?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Research and intelligent systems**
+
+![Machine learning](https://img.shields.io/badge/Machine_Learning-17635f?style=for-the-badge) ![Deep learning](https://img.shields.io/badge/Deep_Learning-17635f?style=for-the-badge) ![NLP](https://img.shields.io/badge/NLP-17635f?style=for-the-badge) ![RAG](https://img.shields.io/badge/RAG-17635f?style=for-the-badge)
+
+**Backend and enterprise**
+
+![Odoo](https://img.shields.io/badge/Odoo-493760?style=for-the-badge&logo=odoo&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-182842?style=for-the-badge&logo=fastapi&logoColor=7de5d5) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-182842?style=for-the-badge) ![Docker](https://img.shields.io/badge/Docker-182842?style=for-the-badge&logo=docker&logoColor=72b8ef) ![Git](https://img.shields.io/badge/Git-182842?style=for-the-badge&logo=git&logoColor=f19379)
+
+</div>
+
+## 05 / GitHub activity
+
+<div align="center">
+  <a href="https://github.com/ALIASHRAFPOUR1382?tab=repositories"><img src="https://img.shields.io/github/stars/ALIASHRAFPOUR1382?style=for-the-badge&amp;label=STARS&amp;color=59498f" alt="GitHub stars" /></a>
+  <a href="https://github.com/ALIASHRAFPOUR1382?tab=followers"><img src="https://img.shields.io/github/followers/ALIASHRAFPOUR1382?style=for-the-badge&amp;label=FOLLOWERS&amp;color=176e68" alt="GitHub followers" /></a>
+  <br/><br/>
+  <a href="https://github.com/ALIASHRAFPOUR1382#contributions"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ALIASHRAFPOUR1382&amp;bg_color=101b30&amp;color=b5c8ea&amp;line=61e6d2&amp;point=b59aff&amp;area=true&amp;hide_border=true" alt="Recent public GitHub contribution activity" /></a>
+</div>
+
+[View activity directly on GitHub](https://github.com/ALIASHRAFPOUR1382#contributions)
+
+## 06 / Collaboration
+
+Open to research collaboration, open-source projects, and applied AI or enterprise software engineering discussions.
+
+<div align="center">
+  <sub>Research with rigor. Engineer with purpose.</sub>
 </div>
